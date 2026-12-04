@@ -3,15 +3,58 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Кафе «На Берегу» на набережной Павлова. Меню, фотографии, отзывы и маршрут до кафе на улице Ломоносова, 17.">
+  <title>Кафе «На Берегу» в Павлове — меню и контакты</title>
+  <meta name="description" content="Кафе на набережной Павлова, ул. Ломоносова, 17. Завтраки, бизнес-ланчи, кофе с собой и банкеты. Часы работы, меню и маршрут.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="На Берегу">
+  <meta property="og:title" content="Кафе «На Берегу» в Павлове — меню и контакты">
+  <meta property="og:description" content="Кафе на набережной Павлова, ул. Ломоносова, 17. Завтраки, бизнес-ланчи, кофе с собой и банкеты. Часы работы, меню и маршрут.">
   <meta name="theme-color" content="#f8f5ef">
   <meta name="page-type" content="place">
   <meta name="page-kind" content="place">
   <meta name="site-kind" content="other">
-  <title>На Берегу — кафе на набережной Павлова</title>
+  <script>document.documentElement.classList.add("nav-loading");</script>
   <link rel="icon" href="assets/logo.webp" type="image/webp">
   <link rel="stylesheet" href="styles.css">
-  <script src="site.js" defer></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CafeOrCoffeeShop",
+      "name": "На Берегу",
+      "telephone": "+79503790717",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ул. Ломоносова, 17",
+        "addressLocality": "Павлово",
+        "addressRegion": "Нижегородская область",
+        "postalCode": "606100",
+        "addressCountry": "RU"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 55.966912,
+        "longitude": 43.064417
+      },
+      "hasMap": "https://yandex.com/maps/org/na_beregu/57070625961/?ll=43.064417%2C55.966912&z=17",
+      "hasMenu": "https://yandex.com/maps/org/na_beregu/57070625961/menu/",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Sunday"],
+          "opens": "10:00:00",
+          "closes": "21:00:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Friday", "Saturday"],
+          "opens": "10:00:00",
+          "closes": "23:00:00"
+        }
+      ]
+    }
+  </script>
+  <script src="site.js" defer onerror="document.documentElement.classList.remove('nav-loading')"></script>
 </head>
 <body>
   <svg class="icon-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -56,7 +99,10 @@
   <main id="main">
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="hero-media">
-        <img src="assets/maps-01.webp" width="768" height="1024" alt="Блюдо и сервировка в кафе «На Берегу»" fetchpriority="high">
+        <picture>
+          <source srcset="assets/maps-01.avif" type="image/avif">
+          <img src="assets/maps-01.webp" width="768" height="1024" alt="Блюдо и сервировка в кафе «На Берегу»" fetchpriority="high">
+        </picture>
       </div>
       <div class="wrap hero-inner">
         <div class="hero-copy" data-enter>
@@ -126,9 +172,14 @@
       </div>
       <div class="gallery" role="region" aria-roledescription="карусель" aria-label="Фотографии кафе">
         <div class="gallery-stage" data-gallery-stage>
-          <figure class="gallery-slide" data-position="0"><img src="assets/maps-01.webp" width="768" height="1024" alt="Салат на сервированном столе" loading="lazy" decoding="async" draggable="false"></figure>
+          <figure class="gallery-slide" data-position="0">
+            <picture>
+              <source srcset="assets/maps-01.avif" type="image/avif">
+              <img src="assets/maps-01.webp" width="768" height="1024" alt="Салат на сервированном столе" loading="lazy" decoding="async" draggable="false">
+            </picture>
+          </figure>
           <figure class="gallery-slide" data-position="1"><img src="assets/maps-02.webp" width="768" height="1024" alt="Красный десерт на белой тарелке" loading="lazy" decoding="async" draggable="false"></figure>
-          <figure class="gallery-slide" data-position="-1"><img src="assets/maps-03.webp" width="768" height="1024" alt="Салат с зеленью на белой тарелке" loading="lazy" decoding="async" draggable="false"></figure>
+          <figure class="gallery-slide" data-position="-1"><img src="assets/maps-03.webp" srcset="assets/maps-03-480.webp 480w, assets/maps-03.webp 768w" sizes="(max-width: 45rem) 62vw, (max-width: 80rem) 45vw, 36rem" width="768" height="1024" alt="Салат с зеленью на белой тарелке" loading="lazy" decoding="async" draggable="false"></figure>
         </div>
         <div class="gallery-controls" hidden>
           <button class="icon-button gallery-prev" type="button" aria-label="Предыдущее фото"><svg class="icon" aria-hidden="true"><use href="#i-prev"/></svg></button>

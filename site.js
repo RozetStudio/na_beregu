@@ -11,6 +11,7 @@ function setNavigation(open) {
 
 nav.classList.add("is-enhanced");
 setNavigation(false);
+document.documentElement.classList.remove("nav-loading");
 mobileHeader.addEventListener("change", () => setNavigation(false));
 navToggle.addEventListener("click", () => {
   setNavigation(navToggle.getAttribute("aria-expanded") === "false");
